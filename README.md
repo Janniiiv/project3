@@ -25,9 +25,7 @@ The to-do list is used to help organize tasks/habits you want to do and track th
 
 ## About the application
 
-**[Project name]** is a web application that ...
-
-Briefly describe the purpose of your application and its main features.
+This application is a to-do list meant for tracking tasks the user wants to complete in a given time period.
 
 ## Technologies
 
@@ -38,6 +36,7 @@ Describe the technologies you used and their role in your project.
 - JavaScript – functionality, DOM scripting and form validation
 - localStorage – saving data in the browser, if used
 - External libraries (jQuery)
+- Tailwind for styling.
 
 ## How to use the application
 
@@ -73,6 +72,10 @@ If there are no known issues, write: **No known issues.**
 
 Reflect on your work and learning process.
 
+-Tried tailwind for the first time, before I have used bootstrap for styling
+-Followed tutorials and asked AI for help if it did not work how I needed it to so need more practice
+
+
 - What did I succeed in?
 - What was challenging?
 - What would I improve if I had more time?
@@ -87,6 +90,9 @@ List all sources, tutorials, images and code examples used in your project.
 If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and briefly explain how it supported your work.
 
 Lecture 9 Juho Kastemaa https://video.laurea.fi/media/Lecture+9+%E2%80%93+External+JavaScript+Libraries%2C+jQuery++Project+3+Kick-off/0_mbbqs4r4
+Tailwind: https://tailwindcss.com/
+Tutorial: https://www.educative.io/courses/complete-guide-to-jquery/project-a-to-do-list
+
 
 
 - [Source or tutorial name](https://example.com/)
