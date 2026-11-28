@@ -20,7 +20,7 @@ The to-do list is used to help organize tasks/habits you want to do and track th
 ## Web links
 
 - **Published application:** [Add your GitHub Pages URL here](https://yourusername.github.io/your-repository/)
-- **GitHub repository:** [Add your repository URL here](https://github.com/yourusername/your-repository)
+- **GitHub repository:** https://github.com/Janniiiv/project3.git
 - **Project video presentation:** [Add your video URL here](https://example.com/)
 
 ## About the application
