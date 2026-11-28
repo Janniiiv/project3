@@ -74,6 +74,7 @@ Reflect on your work and learning process.
 
 -Tried tailwind for the first time, before I have used bootstrap for styling
 -Followed tutorials and asked AI for help if it did not work how I needed it to so need more practice
+-first jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work
 
 
 - What did I succeed in?
@@ -92,8 +93,7 @@ If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and brie
 Lecture 9 Juho Kastemaa https://video.laurea.fi/media/Lecture+9+%E2%80%93+External+JavaScript+Libraries%2C+jQuery++Project+3+Kick-off/0_mbbqs4r4
 Tailwind: https://tailwindcss.com/
 Tutorial: https://www.educative.io/courses/complete-guide-to-jquery/project-a-to-do-list
-
-
+AI USE: First jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work. 
 
 - [Source or tutorial name](https://example.com/)
 - [Image source](https://example.com/)
