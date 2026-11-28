@@ -14,7 +14,7 @@ The to-do list is used to help organize tasks/habits you want to do and track th
 
 -Ability to track habits
 -Animations
--Completion chart for tasks
+-Move completed tasks to a separate list
 
 
 ## Web links
@@ -93,6 +93,7 @@ If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and brie
 Lecture 9 Juho Kastemaa https://video.laurea.fi/media/Lecture+9+%E2%80%93+External+JavaScript+Libraries%2C+jQuery++Project+3+Kick-off/0_mbbqs4r4
 Tailwind: https://tailwindcss.com/
 Tutorial: https://www.educative.io/courses/complete-guide-to-jquery/project-a-to-do-list
+Tailwind tutorial: https://www.youtube.com/watch?v=6biMWgD6_JY&t=159s
 AI USE: First jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work. 
 
 - [Source or tutorial name](https://example.com/)
