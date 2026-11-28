@@ -1,6 +1,6 @@
 # Project 3: To-Do list
 
-**Author(s):** JHanni Virta
+**Author(s):** Janni Virta
 
 ## Project plan
 
