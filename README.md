@@ -86,6 +86,9 @@ List all sources, tutorials, images and code examples used in your project.
 
 If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and briefly explain how it supported your work.
 
+Lecture 9 Juho Kastemaa https://video.laurea.fi/media/Lecture+9+%E2%80%93+External+JavaScript+Libraries%2C+jQuery++Project+3+Kick-off/0_mbbqs4r4
+
+
 - [Source or tutorial name](https://example.com/)
 - [Image source](https://example.com/)
 - AI tool used: ...
