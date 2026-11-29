@@ -71,12 +71,14 @@ If there are no known issues, write: **No known issues.**
 
 ## Self-assessment and learning reflection
 
-Reflect on your work and learning process.
 
 -Tried tailwind for the first time, before I have used bootstrap for styling. I watched a tailwind tutorial on youtube and also asked AI after to create a basic tailwind styling to save time, which I then edited to make the colours and appearance the way I like.
+
 -Followed tutorials and asked AI for help if it did not work how I needed it to so need more practice.
+
 -first jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work.
--Overall I would give a 6/10 for relying on tutorials and some AI help, and because it is very simple.
+
+-Overall, I would give a grade 6/10 for relying on tutorials and some AI help, and because it is very simple.
 
 
 ## Sources and acknowledgements
