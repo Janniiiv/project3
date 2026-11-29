@@ -64,9 +64,7 @@ Example:
 
 ## Known issues / limitations
 
-Describe any known bugs, missing features or other limitations.
-
-If there are no known issues, write: **No known issues.**
+**No known issues.**
 
 
 ## Self-assessment and learning reflection
