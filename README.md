@@ -82,9 +82,13 @@ Reflect on your work and learning process.
 ## Sources and acknowledgements
 
 Lecture 9 Juho Kastemaa https://video.laurea.fi/media/Lecture+9+%E2%80%93+External+JavaScript+Libraries%2C+jQuery++Project+3+Kick-off/0_mbbqs4r4
+
 Tailwind: https://tailwindcss.com/
+
 Tutorial: https://www.educative.io/courses/complete-guide-to-jquery/project-a-to-do-list
+
 Tailwind tutorial: https://www.youtube.com/watch?v=6biMWgD6_JY&t=159s
+
 AI USE: First jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work. I also asked for some tutorials for animations that would work with my project specifically. I asked for a basic structure for styling them with tailwind, then edited the details to make it look the way I like. I used the built in copilot for code completion and fixing some parts of the code on VS code as well. 
 
 
