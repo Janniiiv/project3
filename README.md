@@ -39,8 +39,6 @@ Describe the technologies you used and their role in your project.
   
 - JavaScript – functionality, DOM scripting and form validation
   
-- localStorage – saving data in the browser, if used
-  
 - External libraries (jQuery)
   
 - Tailwind for styling.
