@@ -89,6 +89,8 @@ Tutorial: https://www.educative.io/courses/complete-guide-to-jquery/project-a-to
 
 Tailwind tutorial: https://www.youtube.com/watch?v=6biMWgD6_JY&t=159s
 
+Effects in jquery tutorial: https://www.youtube.com/watch?v=obrU4sevMu0
+
 AI USE: First jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work. I also asked for some tutorials for animations that would work with my project specifically. I asked for a basic structure for styling them with tailwind, then edited the details to make it look the way I like. I used the built in copilot for code completion and fixing some parts of the code on VS code as well. 
 
 
