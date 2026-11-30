@@ -55,7 +55,8 @@ Write short instructions for using the application.
 
 ## Screenshots
 
-Add at least one screenshot of your working application.
+<img width="1896" height="886" alt="image" src="https://github.com/user-attachments/assets/986da32e-0bf8-4df8-87a2-e66b257bf1ea" />
+
 
 Example:
 
@@ -63,43 +64,36 @@ Example:
 
 ## Known issues / limitations
 
-Describe any known bugs, missing features or other limitations.
-
-If there are no known issues, write: **No known issues.**
+**No known issues.**
 
 
 ## Self-assessment and learning reflection
 
-Reflect on your work and learning process.
 
--Tried tailwind for the first time, before I have used bootstrap for styling
--Followed tutorials and asked AI for help if it did not work how I needed it to so need more practice
--first jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work
+-Tried tailwind for the first time, before I have used bootstrap for styling. I watched a tailwind tutorial on youtube and also asked AI after to create a basic tailwind styling to save time, which I then edited to make the colours and appearance the way I like.
 
+-Followed tutorials and asked AI for help if it did not work how I needed it to so need more practice.
 
-- What did I succeed in?
-- What was challenging?
-- What would I improve if I had more time?
-- What did I learn about HTML, CSS, JavaScript and DOM scripting?
-- What remained unclear or what would I like to learn more about?
-- My self-assessed project grade: **xx/10 points**
+-first jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work.
+
+-Overall, I would give a grade 6/10 for relying on tutorials and some AI help, and because it is very simple.
+
 
 ## Sources and acknowledgements
 
-List all sources, tutorials, images and code examples used in your project.
-
-If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and briefly explain how it supported your work.
-
 Lecture 9 Juho Kastemaa https://video.laurea.fi/media/Lecture+9+%E2%80%93+External+JavaScript+Libraries%2C+jQuery++Project+3+Kick-off/0_mbbqs4r4
-Tailwind: https://tailwindcss.com/
-Tutorial: https://www.educative.io/courses/complete-guide-to-jquery/project-a-to-do-list
-Tailwind tutorial: https://www.youtube.com/watch?v=6biMWgD6_JY&t=159s
-AI USE: First jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work. I also asked for some tutorials for animations that would work with my project specifically.
 
-- [Source or tutorial name](https://example.com/)
-- [Image source](https://example.com/)
-- AI tool used: ...
-  - How the tool was used: ...
+Tailwind: https://tailwindcss.com/
+
+Tutorial: https://www.educative.io/courses/complete-guide-to-jquery/project-a-to-do-list
+
+Tailwind tutorial: https://www.youtube.com/watch?v=6biMWgD6_JY&t=159s
+
+Effects in jquery tutorial: https://www.youtube.com/watch?v=obrU4sevMu0
+
+AI USE: First jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work. I also asked for some tutorials for animations that would work with my project specifically. I asked for a basic structure for styling them with tailwind, then edited the details to make it look the way I like. I used the built in copilot for code completion and fixing some parts of the code on VS code as well. I tried to add a fade out effect to tasks following the yotube tutorial mentioned, but I wanted the effect to be more obvious so I asked AI to edit the code to do that. 
+
+
 
 ## License
 
