@@ -13,7 +13,9 @@ The to-do list is used to help organize tasks/habits you want to do and track th
 ### Planned features
 
 -Ability to track habits
+
 -Animations
+
 -Move completed tasks to a separate list
 
 
@@ -32,10 +34,15 @@ This application is a to-do list meant for tracking tasks the user wants to comp
 Describe the technologies you used and their role in your project.
 
 - HTML – page structure
+  
 - CSS – styling and layout
+  
 - JavaScript – functionality, DOM scripting and form validation
+  
 - localStorage – saving data in the browser, if used
+  
 - External libraries (jQuery)
+  
 - Tailwind for styling.
 
 ## How to use the application
