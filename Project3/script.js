@@ -1,5 +1,5 @@
 
-// Add a task
+// Add a habit
 $(document).ready(function() {
     $('#addTaskButton').on('click', function() {
         var task = $('#taskInput').val().trim();
@@ -15,7 +15,7 @@ if (task !== '') {
 }
     });
 
-   // Move task to completed list
+   // Move habit to completed list
     $('#list-container').on('click', 'li', function() {
         $(this).appendTo('#completed-list');
     });
