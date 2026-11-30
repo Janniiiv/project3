@@ -23,7 +23,7 @@ The to-do list is used to help organize tasks/habits you want to do and track th
 
 - **Published application:** https://stellar-puffpuff-b7364c.netlify.app/
 - **GitHub repository:** https://github.com/Janniiiv/project3.git
-- **Project video presentation:** [Add your video URL here](https://example.com/)
+- **Project video presentation:** https://video.laurea.fi/media/Project3VideoJV/0_ecgug3kn
 
 ## About the application
 
@@ -69,7 +69,7 @@ Example:
 
 ## Known issues / limitations
 
-**No known issues.**
+It only has the basic features, it could also have: ability to track habits compelted over a period of time, setting a time goal for how often certain habits should be completed and localstorage so that the habits are saved when the page is refreshed.
 
 
 ## Self-assessment and learning reflection
@@ -81,7 +81,7 @@ Example:
 
 -first jquery adding tasks to the list did not work so I asked gemini how to fix it, then got it to work.
 
--Overall, I would give a grade 6/10 for relying on tutorials and some AI help, and because it is very simple.
+-Overall, I would give a grade 5/10 for relying on tutorials and some AI help, and because it is very simple.
 
 
 ## Sources and acknowledgements
